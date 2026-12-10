@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T03:13:47.989Z",
+  "updatedAt": "2026-12-10T07:21:02.505Z",
   "feeds": {
     "https://blog.xiaow.qzz.io/rss.xml": {
       "name": "笑的博客",
       "url": "https://blog.xiaow.qzz.io",
-      "updatedAt": "2026-12-09T03:13:47.989Z",
+      "updatedAt": "2026-12-10T07:21:02.095Z",
       "ok": true,
       "feed": {
         "title": "笑的博客",
@@ -99,7 +99,7 @@
     "https://www.vvhan.com/rss.xml": {
       "name": "韩小韩博客",
       "url": "https://www.vvhan.com",
-      "updatedAt": "2026-12-09T03:13:47.655Z",
+      "updatedAt": "2026-12-10T07:21:02.505Z",
       "ok": true,
       "feed": {
         "title": "韩小韩博客",
@@ -109,6 +109,14 @@
         "tags": []
       },
       "items": [
+        {
+          "title": "开源一个由 AI 整理的资源导航站",
+          "link": "https://www.vvhan.com/article/knowledge-web-open-source",
+          "pubDate": "Thu, 10 Dec 2026 15:30:00 GMT",
+          "description": "GitHub仓库在线预览297条资源、8个一级分类、28个二级分类，全部由AI辅助整理。站点是纯静态的，无后端、无构建步骤，源码已按MIT协议开源。索引比收藏更有用浏览器收藏夹里躺过上千个链接，但收藏夹是一条线，而人的需求是一个个场景：今天要考证、明天要学剪辑、下周要写汇报。线性结构撑不住场景跳转，",
+          "guid": "https://www.vvhan.com/article/knowledge-web-open-source/",
+          "tags": []
+        },
         {
           "title": "🦞 VH-Claw：便携式 OpenClaw 管理工具，零配置开箱即用",
           "link": "https://www.vvhan.com/article/vh-claw-openclaw",
@@ -179,14 +187,6 @@
           "pubDate": "Wed, 05 Mar 2025 17:06:16 GMT",
           "description": "本文精选一组电脑及手机动态壁纸，让你的设备秒变沉浸式视觉盛宴。壁纸下载壁纸下载壁纸下载",
           "guid": "https://www.vvhan.com/article/pc-mobile-video-wallpaper/",
-          "tags": []
-        },
-        {
-          "title": "Astro 添加 Twikoo 评论组件",
-          "link": "https://www.vvhan.com/article/astro-twikoo",
-          "pubDate": "Mon, 03 Mar 2025 12:16:16 GMT",
-          "description": "Astro在使用视图过渡路由时，在跳转路由时，会导致JS文件只有在第一次进入页面时生效，所以Astro在使用视图过渡路由下Twikoo时无法正常使用的，我是单独写了一个评论组件，对Twikoo进行动态加载，然后在需要评论的页面引入的。创建Twikoo评论组件&#x3C;!--Comment.astr",
-          "guid": "https://www.vvhan.com/article/astro-twikoo/",
           "tags": []
         }
       ]
